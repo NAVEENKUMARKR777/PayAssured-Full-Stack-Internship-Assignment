@@ -189,9 +189,14 @@ Add 3–5 screenshots into a `screenshots` folder at the project root:
 
 For example:
 
-- `screenshots/case-list.png`
-- `screenshots/case-detail.png`
-- `screenshots/case-create.png`
+<img width="1920" height="1080" alt="Screenshot 2025-12-04 175133" src="https://github.com/user-attachments/assets/bb5c75c2-6b4e-4a43-9337-e729297857c5" />
+
+<img width="1920" height="1080" alt="Screenshot 2025-12-04 175255" src="https://github.com/user-attachments/assets/9fbf2748-8cb0-4a1b-98de-e6913d6d9730" />
+
+
+<img width="1920" height="1080" alt="Screenshot 2025-12-04 175409" src="https://github.com/user-attachments/assets/add79b9c-470b-4818-a23b-887e9ab124e1" />
+
+
 
 These can then be referenced in your GitHub repository / submission.
 
